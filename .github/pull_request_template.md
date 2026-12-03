@@ -19,7 +19,7 @@ If an item does not apply, tick it and write "n/a" behind it.
 ## Release Checklist
 
 - [ ] Tests/CI green
-- [ ] Code review by a second engineer
+- [ ] Code review by a second engineer or a second, independent AI agent
 - [ ] Security impact checked (auth, secrets, customer data, new dependencies)
 - [ ] No open high/medium findings (Dependabot/scanners)
 - [ ] Rollback plan clear (for infra/DB changes)
