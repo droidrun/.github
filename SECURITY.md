@@ -7,7 +7,7 @@ This policy applies to every repository in the `droidrun` GitHub organization th
 
 Do not report security problems through public GitHub issues, discussions or pull requests.
 
-Email **security@droidrun.ai** instead. Please include as much of the following as you can:
+Email **incident@droidrun.ai** instead. Please include as much of the following as you can:
 
 - where the problem is (repository, SDK, API endpoint, app or service)
 - the type of problem (for example missing authorization, injection, data exposure)
